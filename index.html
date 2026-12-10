@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flow Studio – fitko jen pro ženy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><b class="brand">🌸 Flow Studio</b>
+<div><a href="#lekce">Lekce</a><a href="#rozvrh">Rozvrh</a><a href="#cenik">Ceník</a><a href="#treneri">Trenérky</a><a href="#faq">Dotazy</a><a href="#kontakt" class="cta">Vyzkoušet zdarma</a></div></nav>
+
+<header class="hero">
+<div>
+<span class="pill">Fitko jen pro ženy</span>
+<h1>Cvičte v klidu, s radostí a po svém</h1>
+<p>Malé, příjemné studio bez zrcadel, která soudí, a bez tlaku. Skupinové lekce, vlastní posilovna a trenérky, které vám poradí. První lekce je zdarma.</p>
+<a class="btn" href="#kontakt">Rezervovat první lekci</a> <a class="btn ghost" href="#cenik">Ceník</a>
+</div>
+<div class="stats">
+<div><b>8</b><span>druhů lekcí</span></div>
+<div><b>12</b><span>žen max. na lekci</span></div>
+<div><b>6–22</b><span>otevřeno denně</span></div>
+<div><b>3</b><span>zkušené trenérky</span></div>
+</div>
+</header>
+</div>
+
+<section id="lekce"><div class="wrap">
+<h2>Naše lekce</h2>
+<p class="lead">Každá lekce je pro začátečnice i pokročilé, cviky vždy upravíme podle vaší úrovně.</p>
+<div class="filters" role="group" aria-label="Filtr lekcí">
+<button data-f="all" aria-pressed="true">Vše</button>
+<button data-f="mind" aria-pressed="false">Klid a tělo</button>
+<button data-f="kond" aria-pressed="false">Kondice</button>
+<button data-f="sila" aria-pressed="false">Síla</button>
+</div>
+<div class="grid" id="classes"></div>
+</div></section>
+
+<section id="rozvrh"><div class="wrap">
+<h2>Týdenní rozvrh</h2>
+<p class="lead">Na lekce se rezervujte předem, počet míst je omezený.</p>
+<div class="filters" id="days" role="tablist" aria-label="Dny v týdnu"></div>
+<div class="wide"><table><thead><tr><th>Čas</th><th>Lekce</th><th>Trenérka</th><th>Délka</th><th>Volná místa</th></tr></thead><tbody id="sched"></tbody></table></div>
+</div></section>
+
+<section id="cenik"><div class="wrap">
+<h2>Ceník</h2>
+<p class="lead">Ceny jsou včetně DPH. Žádné skryté poplatky, členství můžete kdykoli ukončit s měsíční výpovědní lhůtou.</p>
+<div class="filters" role="group" aria-label="Platba">
+<button data-p="m" aria-pressed="true">Platba měsíčně</button>
+<button data-p="y" aria-pressed="false">Platba na rok (úspora 17 %)</button>
+</div>
+<div class="grid" id="plans"></div>
+<div class="two" style="margin-top:20px">
+<div class="box"><h3>Jednorázově</h3><ul>
+<li>Jednorázový vstup na lekci: <b>189 Kč</b></li>
+<li>Vstup do posilovny (2 hodiny): <b>129 Kč</b></li>
+<li>Permanentka 10 vstupů (platnost 3 měsíce): <b>1 590 Kč</b></li>
+<li>První zkušební lekce: <b>zdarma</b></li>
+</ul></div>
+<div class="box"><h3>Slevy a doplňky</h3><ul>
+<li>Studentky a seniorky: <b>−15 %</b></li>
+<li>Přivedeš kamarádku: <b>1 měsíc −300 Kč</b> pro obě</li>
+<li>Osobní trénink 60 min: <b>690 Kč</b></li>
+<li>Pronájem ručníku: <b>30 Kč</b></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="treneri"><div class="wrap">
+<h2>Naše trenérky</h2>
+<div class="grid" id="team"></div>
+</div></section>
+
+<section id="studio"><div class="wrap">
+<h2>Co v studiu najdete</h2>
+<div class="two">
+<div class="box"><h3>🏋️ Vybavení</h3><ul>
+<li>posilovna s činkami, kabely a stroji pro celé tělo</li>
+<li>dva sály s parketami a zázemím pro jógu a pilates</li>
+<li>podložky, kruhy, expandery a míče zdarma</li>
+<li>cardio zóna s běžeckými pásy a eliptickými trenažéry</li>
+</ul></div>
+<div class="box"><h3>🛁 Zázemí</h3><ul>
+<li>čisté šatny s uzamykatelnými skříňkami</li>
+<li>sprchy s vlastním šamponem a sprchovým gelem</li>
+<li>fén, žehlička na vlasy a kosmetický koutek</li>
+<li>relaxační zóna s čajem a vodou zdarma</li>
+</ul></div>
+<div class="box"><h3>⏰ Otevírací doba</h3><ul>
+<li>Po–Pá: <b>6:00–22:00</b></li>
+<li>Sobota: <b>8:00–20:00</b></li>
+<li>Neděle: <b>9:00–18:00</b></li>
+<li>Recepce: Po–Pá 9:00–20:00</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Časté dotazy</h2>
+<div class="faq" id="faqList"></div>
+</div></section>
+
+<section id="kontakt"><div class="wrap">
+<h2>Rezervace první lekce zdarma</h2>
+<div class="checkout">
+<form class="box" id="trialForm">
+<label>Jméno a příjmení<input name="name" required autocomplete="name"></label>
+<label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+<label>Telefon<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Vybraná lekce<select name="cls" id="clsSelect"></select></label>
+<label>Zkušenosti s cvičením
+<select name="lvl"><option>Začátečnice</option><option>Mírně pokročilá</option><option>Pokročilá</option></select></label>
+<label>Zdravotní omezení nebo poznámka (nepovinné)<textarea name="note" rows="3"></textarea></label>
+<label class="chk"><input type="checkbox" required> Souhlasím se zpracováním osobních údajů pro účely rezervace.</label>
+<p id="msg" role="alert"></p>
+<button class="btn" type="submit">Odeslat rezervaci</button>
+</form>
+<div class="box">
+<h3>📍 Kde nás najdete</h3>
+<ul class="plain">
+<li>Ukázková 12, 700 00 Ostrava</li>
+<li>📞 +420 777 000 111</li>
+<li>✉️ ahoj@flowstudio.cz</li>
+<li>🚌 Zastávka Náměstí, 2 minuty chůze</li>
+<li>🅿️ Parkování zdarma před budovou</li>
+</ul>
+<p class="lead">Kontaktní údaje, ceny a rozvrh jsou ukázkové, upravte je podle sebe.</p>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">🌸 Flow Studio · Fitko jen pro ženy · Cvičíme s radostí</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
